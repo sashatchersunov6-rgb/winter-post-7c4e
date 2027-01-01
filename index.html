@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru" class="opening"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#101e39">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; connect-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta property="og:title" content="Почта Деда Мороза">
+<meta property="og:description" content="Вам пришло новогоднее послание.">
+<title>Почта Деда Мороза</title>
+<link rel="preload" as="image" href="night.webp">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="ink.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="book.woff2">
+<link rel="icon" type="image/svg+xml" href="letter.svg">
+<link rel="stylesheet" href="snow.css">
+<script src="post.js" defer></script>
+</head>
+<body>
+<div class="landscape" aria-hidden="true"><div class="top"></div><div class="bottom"></div></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main id="card">
+  <header><span class="rule"></span><span>Почта Деда Мороза</span><span class="rule"></span></header>
+  <div class="gift" aria-hidden="true">
+    <i class="glow"></i>
+    <svg viewBox="0 0 400 220" class="orbit"><defs>
+       <linearGradient id="tail"><stop stop-color="#ffce73" stop-opacity="0"/><stop offset=".46" stop-color="#ffdf91"/><stop offset=".89" stop-color="#fff5ce"/><stop offset="1" stop-color="#ffce73" stop-opacity=".16"/></linearGradient>
+       <path id="star" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12Z" fill="#ffefb5"/>
+    </defs>
+    <path d="M42 110C-17 215 362 92 367 40C372 6 264 25 153 85" stroke="url(#tail)" opacity=".55" fill="none" stroke-dasharray="1 6" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M28 142C45 182 277 105 359 55Q373 45 365 37" stroke="url(#tail)" opacity=".57" fill="none"/>
+    <use href="#star" x="48" y="146"/><use href="#star" x="350" y="56"/><use href="#star" transform="translate(101 42) scale(.8)"/>
+    <use href="#star" transform="translate(338 144) scale(.74)"/><use href="#star" transform="translate(61 72) scale(.46)"/><use href="#star" transform="translate(308 170) scale(.49)"/>
+    </svg>
+    <img alt="" src="letter.svg" width="430" height="290" draggable="false">
+  </div>
+  <section id="message" aria-live="polite">
+    <p id="kicker"><i></i><span id="notice">Новое сообщение</span><i></i></p>
+    <h1><span id="call">Позовите</span> <em id="recipient"></em></h1>
+    <button id="open" type="button" disabled><svg aria-hidden="true" viewBox="0 0 26 28"><path d="M4.6 2.8Q1 1 1 5.5V22.5Q1 27 5 25L22.5 16.7Q27 14 22.5 11Z"/></svg><span>Открыть письмо</span></button>
+    <p id="problem" hidden></p>
+  </section>
+  <noscript><p>Чтобы увидеть письмо, откройте ссылку в браузере с JavaScript.</p></noscript>
+</main>
+<section id="cinema" aria-label="Новогоднее послание" hidden>
+  <video id="film" playsinline webkit-playsinline preload="auto" aria-label="Послание от Деда Мороза"></video>
+  <div id="wait" role="status"><img src="letter.svg" alt="" width="140" height="94"><p id="loading">Открываем письмо…</p><progress id="progress" max="1" value="0"></progress><button id="resume" hidden>Смотреть</button></div>
+  <button id="close" type="button" aria-label="Вернуться к письму"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6L18 18M6 18L18 6"/></svg></button>
+</section>
+</body></html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 290">
+<defs>
+ <linearGradient id="paper" x2=".28" y2="1">
+ <stop stop-color="#fffcdd"/><stop offset=".54" stop-color="#ffedbd"/><stop offset="1" stop-color="#eac289"/>
+ </linearGradient>
+ <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#ddab6b"/><stop offset=".44" stop-color="#f8d59e"/><stop offset="1" stop-color="#c99463"/></linearGradient>
+ <linearGradient id="front" x2=".2" y2="1"><stop stop-color="#e5b678"/><stop offset=".3" stop-color="#f3ce96"/><stop offset=".9" stop-color="#fff0c8"/><stop offset="1" stop-color="#ffe4af"/></linearGradient>
+ <linearGradient id="gold" x2=".5" y2="1"><stop stop-color="#fff6c1"/><stop offset=".48" stop-color="#ffd582"/><stop offset="1" stop-color="#e79a3d"/></linearGradient>
+ <radialGradient id="wax" cx=".35" cy=".2" r=".8">
+ <stop stop-color="#ff6341"/><stop offset=".35" stop-color="#df291d"/><stop offset=".78" stop-color="#b31415"/><stop offset=".94" stop-color="#8e0e14"/><stop offset="1" stop-color="#5a0e10"/></radialGradient>
+ <linearGradient id="stamp" x2=".3" y2="1"><stop stop-color="#7c1310"/><stop offset=".35" stop-color="#b41510"/><stop offset="1" stop-color="#e43421"/></linearGradient>
+ <pattern id="post" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+ <rect width="12" height="39" fill="#b63627"/><rect x="19" width="12" height="39" fill="#285760"/>
+ </pattern>
+ <filter id="shade" x="-35%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="6" stdDeviation="3" flood-color="#552509" flood-opacity=".5"/></filter>
+ <filter id="papertexture" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <g id="arm" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <path d="M0 -3V-26m-8 9 8 6 8-6M-5-22l5 4 5-4"/><path stroke-width="2" d="M-5-5v-4h-4"/>
+ </g>
+ <g id="flake" stroke-width="3">
+ <use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+ <circle r="4" fill="currentColor" stroke-width="1"/>
+ </g>
+ <path id="blob" d="M-43-13C-42-21-35-24-31-31S-20-41-12-42S-4-46 6-45S14-42 23-39S34-30 38-23S46-18 46-5S42 5 42 13S38 23 30 30S23 42 11 43S-3 49-13 44S-26 44-32 35S-38 24-43 18S-48 6-46-2Z"/>
+</defs>
+<g transform="translate(0 1)">
+ <rect x="40" y="34" width="350" height="222" rx="8" fill="#b7834e"/>
+ <rect x="40" y="30" width="350" height="220" rx="7" stroke="#ffe0a6" stroke-width="2" fill="url(#edge)"/>
+ <path d="M41 38L215 154 42 247Z" fill="url(#paper)"/><path d="M389 38L215 154 388 247Z" fill="url(#paper)"/>
+ <path d="M42 244L189 132Q216 109 242 132L388 244Q389 250 382 250H48Q42 250 42 244Z" fill="url(#front)" stroke="#d09c61" stroke-width="2"/>
+ <path d="M46 244L189 134Q216 111 242 134L384 244" fill="none" stroke="#fffde3" stroke-width="2"/>
+ <path d="M41 39L195 155Q215 169 235 155L389 39Q390 30 380 30H50Q40 30 41 39Z" fill="url(#paper)" filter="url(#shade)"/>
+ <path d="M54 40L201 149Q215 160 229 149L376 40Z" stroke="#c79255" stroke-width="1.7" fill="none"/>
+ <path d="M62 43L201 145Q215 156 229 145L368 43" stroke="#d9ad64" stroke-width=".9" fill="none"/>
+ <rect x="48" y="38" width="334" height="204" rx="2" fill="none" stroke="url(#post)" stroke-width="8"/>
+ <rect x="56" y="46" width="318" height="188" rx="1" fill="none" stroke="#a9814b" stroke-width="1" opacity=".66"/>
+ <rect width="346" height="217" x="42" y="32" fill="#eee" filter="url(#papertexture)" opacity=".15" style="mix-blend-mode:multiply"/>
+ <g transform="translate(215 147)" filter="url(#shade)">
+  <use href="#blob" fill="#821210" transform="translate(0,3)"/><use href="#blob" fill="url(#wax)" stroke="#b42818"/>
+  <circle r="36" fill="#ce301a" stroke="#f86841" stroke-width="2"/><circle r="33" fill="url(#stamp)" stroke="#780f0c" stroke-width="2.3"/>
+  <circle r="31" fill="none" stroke="#ff9a54" stroke-width="1.3"/>
+  <use href="#flake" y="2" stroke="#81160a" color="#8c2010"/><use href="#flake" color="#ffd982" stroke="url(#gold)"/>
+  <path d="M-41 -8Q-39 -25 -21 -34M-12 -39Q-2 -44 6 -41" stroke="#ffc291" stroke-linecap="round" opacity=".6" stroke-width="2.6" fill="none"/>
+  <path d="M10 40Q30 34 36 20" fill="none" stroke="#ff7945" stroke-width="1.7"/>
+ </g>
+</g></svg>
